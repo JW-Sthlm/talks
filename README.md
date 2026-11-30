@@ -89,6 +89,12 @@ Each talk lives in its own folder named `<topic>-<year>` (e.g. `frontier-firms-2
 
 The root [`index.html`](./index.html) is the keynotes page of jw-sthlm.github.io and mirrors the table above. It uses the shared site styles at `/assets/site.css` and `/assets/site.js` from the JW-Sthlm.github.io repository, so it only renders fully when served from the live domain or a local server that maps both repositories. Talks given more than once are grouped as one entry with several deliveries.
 
+Audience landing pages use the same site header as the keynotes page.
+The shared `/assets/site-header.css` leaves their content styles unchanged.
+Run `python assets\talk_navigation.py` after updating those pages. It preserves
+presentation and PDF links, skips actual decks and archived releases, and
+scopes older landing-page navigation styles so they cannot override the header.
+
 Feature the latest delivered talk first. Add new talks above older entries; updating an older deck must not promote it.
 
 When adding a new talk:
