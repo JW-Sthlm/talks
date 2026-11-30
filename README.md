@@ -12,6 +12,7 @@ Each talk has its own folder and runs as a live HTML deck on GitHub Pages.
 |------|-------|-------|------|
 | November 2026 | Enter the Agentic Enterprise Era | English | [Open talk](https://jw-sthlm.github.io/talks/agentic-enterprise-era-2026/) |
 | 2026-11 | Enter the Agentic Enterprise Era | Keynote (English) | [Open talk](https://jw-sthlm.github.io/talks/agentic-enterprise-era-2026/) |
+| 2026-11-30 | Who makes the call? Organizing AI | Enterprise Heads of AI roundtable (English) | [Open talk](https://jw-sthlm.github.io/talks/catapult-agentic-organization-2026/) |
 | 2026-10-28 | Microsoft IQ: why context wins the AI deal | Knowit Nordic (English, Johan's sections with Ben Gibbs handovers) | [Open deck](https://jw-sthlm.github.io/talks/knowit-microsoft-iq-2026/) |
 | 2026 | När AI börjar göra jobbet | Nexer kundevent (Swedish, with Sara Kiraly) | [Open talk](https://jw-sthlm.github.io/talks/nexer-frontier-event-2026/) |
 | 2026 | What happens when AI joins your project team? | Capgemini / Graduate consulting | [Open talk](https://jw-sthlm.github.io/talks/capgemini-graduate-consulting-2026/) |
@@ -21,6 +22,12 @@ Each talk has its own folder and runs as a live HTML deck on GitHub Pages.
 | 2026-04 | Autonoma Agenter. Vad är det och vågar vi? | Internal Microsoft session | [Open deck](https://jw-sthlm.github.io/talks/agents-2026/) |
 
 ## How talks are published
+
+### Catapult organization edition
+
+The 30 November roundtable has its own cover, dated audience deck and PDF.
+Publish only `index.html`, `deck.html`, `audience.pdf` and `title.jpg` from its
+reviewed collection package. Speaker notes and the storyboard stay private.
 
 ### Agentic Enterprise Era audience release
 
